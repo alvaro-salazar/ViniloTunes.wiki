@@ -17,7 +17,7 @@ La arquitectura de la aplicación "Álbumes de Vinilo" sigue el patrón de arqui
 2. **View (Vista):** Interfaz de usuario (UI) que incluye las actividades y fragmentos para mostrar la lista de álbumes y los detalles de un álbum seleccionado.
 3. **ViewModel:** Capa intermedia entre el Modelo y la Vista. Contiene la lógica de presentación y expone datos a la Vista a través de objetos LiveData y métodos.
 
-![Arquitectura MVVM para Android](url_de_la_imagen)
+![Arquitectura MVVM para Android](https://github.com/alvaro-salazar/ViniloTunes/assets/43754402/647b36bb-723a-4859-9c5f-72a236c1456a)
 
 ## Componentes Clave
 Los componentes clave de la aplicación son los siguientes:
